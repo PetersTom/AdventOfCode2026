@@ -1,5 +1,3 @@
-import sys
-
 source = "../inputs/day9.txt"
 with open(source) as f:
     grid = [list(l.strip()) for l in f.readlines()]
